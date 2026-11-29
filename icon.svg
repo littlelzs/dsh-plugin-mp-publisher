@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="WeChat Publisher">
+  <!-- 一张带折角的稿纸 + 绿色对勾，表示「写完并归档」 -->
+  <rect x="10" y="6" width="38" height="50" rx="5" fill="#f6f8fa" stroke="#1a6d3c" stroke-width="2.5"/>
+  <path d="M38 6 L48 16 L38 16 Z" fill="#d7e8dd" stroke="#1a6d3c" stroke-width="2.5" stroke-linejoin="round"/>
+  <g stroke="#1a6d3c" stroke-width="2.5" stroke-linecap="round">
+    <line x1="17" y1="22" x2="40" y2="22"/>
+    <line x1="17" y1="30" x2="40" y2="30"/>
+    <line x1="17" y1="38" x2="33" y2="38"/>
+  </g>
+  <circle cx="45" cy="47" r="13" fill="#1a6d3c"/>
+  <path d="M38.5 47 L43 51.5 L52 42" fill="none" stroke="#ffffff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
