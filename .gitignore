@@ -1,0 +1,41 @@
+# ---- 凭据：绝对不能进仓库 ----
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# ---- 运行产物 ----
+out/
+tmp/
+logs/
+*.log
+__pycache__/
+*.py[cod]
+*.pyo
+
+# ---- Node ----
+node_modules/
+npm-debug.log*
+
+# ---- 本机运行数据（含你的选题/配置，按需自行保留）----
+config.json
+topics.json
+topics.json.bak
+*.bak
+*.bak-*
+
+# ---- 编辑器 / 系统 ----
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---- 生成的封面与素材 ----
+covers/
+*.png
+*.jpg
+*.jpeg
+*.webp
+!icon.svg
