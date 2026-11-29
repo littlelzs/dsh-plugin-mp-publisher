@@ -134,7 +134,6 @@ collect.py / propose_topics.py  →  topics.json（选题池）
 
 - 本插件由个人项目整理而来，接口以 2026-11 的公众号后台为准。
 - `scripts/` 里的 `collect.py`、`propose_topics.py` 依赖外部 RSS 源与 LLM 端点，跑不通先看 `out/*.log`。
-- 不包含任何账号凭据、密钥或个人数据。
 
 ## License
 
