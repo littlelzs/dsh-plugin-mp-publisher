@@ -1,0 +1,53 @@
+{
+  "name": "dsh-plugin-mp-publisher",
+  "version": "1.1.0",
+  "private": false,
+  "description": "DSH plugin: WeChat Official Account automation — write, typeset and publish to draft box",
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "scripts",
+    "icon.svg",
+    "requirements.txt",
+    ".env.example"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-sidebar",
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  },
+  "dependencies": {
+    "juice": "^12.2.6"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "wechat",
+    "official-account",
+    "公众号",
+    "automation"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/littlelzs/dsh-plugin-mp-publisher.git"
+  },
+  "license": "MIT"
+}
